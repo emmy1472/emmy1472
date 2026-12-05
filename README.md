@@ -1,5 +1,7 @@
 # Hi, I'm Emmanuel 👋
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://emmabotech-porfolio.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akinmolayan-emmanuel-3a3113333/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmanuelakinmolayan1@gmail.com)
+
 **Full-Stack Software Engineer** · Python (Django / FastAPI) · TypeScript (React / Next.js) · AI-powered apps
 
 I build production-ready web platforms end to end, from the database and APIs to the interface users actually touch. Lately I've been working on **AI document pipelines** and a **digital fashion platform** that connects designers, brands and manufacturers.
@@ -7,7 +9,7 @@ I build production-ready web platforms end to end, from the database and APIs to
 - 🔭 Currently building **[Fashion Lab](https://github.com/emmy1472/fashion-lab)**, a platform for pattern design, production and fashion commerce
 - 🤖 Recently shipped **[DocuStruct](https://github.com/emmy1472/DocuStruct)**, an agentic pipeline that turns documents into structured, searchable knowledge
 - 💼 **Open to** full-time, contract and remote software engineering roles
-- 📫 Reach me at **emmanuelakinmolayan1@gmail.com** · [Portfolio](https://emmyds-portfolio.vercel.app)
+- 📫 Reach me at **emmanuelakinmolayan1@gmail.com** · [LinkedIn](https://www.linkedin.com/in/akinmolayan-emmanuel-3a3113333/) · [Portfolio](https://emmabotech-porfolio.vercel.app/)
 
 ---
 
